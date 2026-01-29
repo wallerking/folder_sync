@@ -1,0 +1,3 @@
+@echo off
+echo Starte Ordner-Ueberwachung...
+powershell -ExecutionPolicy Bypass -NoExit -File "%~dp0Watch-And-Move.ps1"
